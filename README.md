@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/36602568/gemini-code-1797733196677.html)
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
